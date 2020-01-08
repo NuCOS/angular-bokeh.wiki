@@ -5,8 +5,6 @@ This angular-project is located at: <https://github.com/NuCOS/angular-bokeh>.
 From here you can implement your interactions,
 we wanted to keep this example as clean as possible, that is why we did not over-float the example with stuff that actually is not in a direct connection with the basic-problem described above.
 
-In short, I show that you have to do a little bit more work, you can not put the boilerplate into the html part like in your example.
-
 To integrate the BokehJS lib into an Angular project we use an angular component named **bokeh-chart**. The plotting data is most likely provided by a websocket service, in our example, we use **aiohttp**, but you are free to set up any other websocket connection.
 The angular component may be integrated anywhere in the html by its tag-name, the following snippet shows the Bokeh chart component
 
