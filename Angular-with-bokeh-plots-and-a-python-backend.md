@@ -1,6 +1,9 @@
-you want to be able to send update events from the python back-end and have all the nice interactions like button press- and text input- events coming with Angular, right?
+If you want to be able to send update events from the python back-end and have all the nice interactions like button press- and text input- events coming with Angular, you might like this first example on the usage:
 
-I prepared a nice and clean angular-project for you, see in <https://github.com/NuCOS/angular-bokeh>, but the interactions you would have to implement as you wish, i did not want to over-float the example with stuff that actually is not in a direct connection with the problem you described.
+This angular-project is located at: <https://github.com/NuCOS/angular-bokeh>.
+
+From here you can implement your interactions,
+we wanted to keep this example as clean as possible, that is why we did not over-float the example with stuff that actually is not in a direct connection with the basic-problem described above.
 
 In short, I show that you have to do a little bit more work, you can not put the boilerplate into the html part like in your example.
 
