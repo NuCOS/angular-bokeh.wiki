@@ -12,7 +12,7 @@ They should be:
 Dynamic chart example
 *********************
 
-One of the main objectives of such applications for example is the overview of data just in time, independent of the working platform. And the origin of the data should be of no technical relevance, may it come from other IoT devices like sensors or servers or other connected resources.
+One of the main objectives of such applications for example is the overview of data just in time, independent of the working platform. Furthermore the origin of the data should be of no technical relevance, may it come from other IoT devices like sensors or servers or other connected resources.
 
 Dynamic Dashboard Showcase
 **************************
