@@ -9,7 +9,11 @@ Here we show how to update a number in a label. For that end we have to use Labe
 
 This code snippet shows how the source may be updated every 300 ms and how the data is processed further within the adapter which is a small snippet of JavaScript Code. On Python side the AjaxDataSource behaves mostly like every static data source which is of the format
 
-<script src="https://gist.github.com/skidzo/1ac8599dfc054e269bd545a2f55c1ed6.js"></script>
+``` python
+    data = {'x_values': [1, 2, 3, 4, 5],
+            'y_values': [6, 7, 2, 3, 6]}
+    ColumnDataSource(data=data)
+```
 
 To provide continuous data the ajax way we must use an URL that is supported by our web server. As stated previously we use aiohttp and as such we may include this route as a POST route as follows:
 

@@ -1,6 +1,8 @@
 Welcome to the angular-bokeh wiki!
 ----------------------------------
 
+[[/combined_angular_bokeh.png]]
+
 considering Industry 4.0 applications in general there are inevitable requirements for them:
 They should be:
 
