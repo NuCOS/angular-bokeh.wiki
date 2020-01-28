@@ -5,15 +5,15 @@ A dashboard must show data which can be updated at any time. In some situation w
 The easiest way to provide dynamic data for the chart is the use of ajax calls for Bokeh charts. Luckily this is already implemented as a standard way in Bokeh charts. Ajax data structures behave the same as usual data structures and may be used as a seamless way to update data in a regular interval.
 Here we show how to update a number in a label. For that end we have to use LabelSet because that is the only dynamically updated data structure in combination with a text shown on the chart. We put the following code in a separate class ChartProvider in our Python back-end, which has then a function like:
 
-
+<script src="https://gist.github.com/skidzo/3c728620ac0c9d6e82ec9e0c6d528587.js"></script>
 
 This code snippet shows how the source may be updated every 300 ms and how the data is processed further within the adapter which is a small snippet of JavaScript Code. On Python side the AjaxDataSource behaves mostly like every static data source which is of the format
 
-
+<script src="https://gist.github.com/skidzo/1ac8599dfc054e269bd545a2f55c1ed6.js"></script>
 
 To provide continuous data the ajax way we must use an URL that is supported by our web server. As stated previously we use aiohttp and as such we may include this route as a POST route as follows:
 
-
+<script src="https://gist.github.com/skidzo/07333d1ec04640d050570aacde3f5d55.js"></script>
 
 In the end, we can include the chart_item which comes out of a ChartProvider the same way we described in detail previously in our article. The chart_item is a json formatted chart which is self-contained. That means also that the chart has the data fetch mechanism ajax  already included. In the following picture we see the chart figure included in a typical angular material card:
 
