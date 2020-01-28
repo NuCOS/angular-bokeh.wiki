@@ -1,5 +1,4 @@
-Welcome to the angular-bokeh wiki!
-----------------------------------
+# Welcome to the angular-bokeh wiki!
 
 [[/combined_angular_bokeh.png]]
 
@@ -11,13 +10,13 @@ They should be:
 * easy to integrate in existing networks and
 * interoperable - be easily connected to any other service. 
 
-Dynamic chart example
-*********************
+## Dynamic chart example
 
 One of the main objectives of such applications for example is the overview of data just in time, independent of the working platform. Furthermore the origin of the data should be of no technical relevance, may it come from other IoT devices like sensors or servers or other connected resources.
 
-Dynamic Dashboard Showcase
-**************************
+see [here](/Angular-with-bokeh-plots-and-a-python-backend.md)
+
+## Dynamic Dashboard Showcase
 
 This can be achieved using the web-app architecture we provide in this repository.
 we have built a dynamic dashboard with our recently proposed architecture. It consists of Angular as a framework which has grown into a very mature front-end solution in the last few years. It offers nice standard components of web apps within Angular Material, which can be extended easily to any more complex view or component.
@@ -29,3 +28,5 @@ Some typical problems which arise on the way are e.g.
 dynamic data provision within charts or number representation,
 using independent Bokeh charts in the Angular app, each chart should be a component and the content of the chart is fully back-end driven,
 flexibility - for example - to arrange charts on the board.
+
+see [here](/Dynamic-Data-provision-Dash-Bord.md)
