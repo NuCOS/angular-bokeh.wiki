@@ -14,7 +14,7 @@ They should be:
 
 One of the main objectives of such applications for example is the overview of data just in time, independent of the working platform. Furthermore the origin of the data should be of no technical relevance, may it come from other IoT devices like sensors or servers or other connected resources.
 
-see [here](/wiki/Angular-with-bokeh-plots-and-a-python-backend.md)
+see [here](../blob/master/wiki/Angular-with-bokeh-plots-and-a-python-backend.md)
 
 ## Dynamic Dashboard Showcase
 
