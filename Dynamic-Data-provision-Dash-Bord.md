@@ -49,7 +49,17 @@ This code snippet shows how the source may be updated every 300 ms and how the d
 
 To provide continuous data the ajax way we must use an URL that is supported by our web server. As stated previously we use aiohttp and as such we may include this route as a POST route as follows:
 
-<script src="https://gist.github.com/skidzo/07333d1ec04640d050570aacde3f5d55.js"></script>
+``` python
+from aiohttp import web
+
+app = web.Application(debug=False)
+app.add_routes([web.get('/admin', admin),
+                web.post('/number', number)])
+
+async def number(request):
+    n = np.random.random()
+    return web.json_response({"number": "%.2f" % n})
+```
 
 In the end, we can include the chart_item which comes out of a ChartProvider the same way we described in detail previously in our article. The chart_item is a json formatted chart which is self-contained. That means also that the chart has the data fetch mechanism ajax  already included. In the following picture we see the chart figure included in a typical angular material card:
 
