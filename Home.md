@@ -29,4 +29,4 @@ dynamic data provision within charts or number representation,
 using independent Bokeh charts in the Angular app, each chart should be a component and the content of the chart is fully back-end driven,
 flexibility - for example - to arrange charts on the board.
 
-see [here](/Dynamic-Data-provision-Dash-Bord.md)
+see [[Dynamic-Data-provision-Dash-Bord]]
