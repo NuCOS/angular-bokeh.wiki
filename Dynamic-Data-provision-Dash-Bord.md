@@ -5,7 +5,39 @@ A dashboard must show data which can be updated at any time. In some situation w
 The easiest way to provide dynamic data for the chart is the use of ajax calls for Bokeh charts. Luckily this is already implemented as a standard way in Bokeh charts. Ajax data structures behave the same as usual data structures and may be used as a seamless way to update data in a regular interval.
 Here we show how to update a number in a label. For that end we have to use LabelSet because that is the only dynamically updated data structure in combination with a text shown on the chart. We put the following code in a separate class ChartProvider in our Python back-end, which has then a function like:
 
-[chart_provider.py](https://gist.githubusercontent.com/skidzo/3c728620ac0c9d6e82ec9e0c6d528587/raw/8e1132f7b6dcc199d6a86d97be7334c141fc3cba/chart_provider.py)
+``` python
+    class ChartProvider():
+    
+      def chartExample(self, id_):
+        # Bokeh related code
+        adapter = CustomJS(code="""
+        const value = cb_data.response.number;
+        const result = {label: [value]};
+        return result;
+        """)
+    
+        # create a new plot
+        q = np.array([0,  0, 0, -1, -1,  1, 1]) - 2
+        r = np.array([0, -1, 1,  0,  1, -1, 0]) 
+    
+        source = AjaxDataSource(data_url='http://localhost:9000/number',
+                                polling_interval=300, adapter=adapter)
+    
+        p = figure(plot_height=HEIGHT, plot_width=WIDTH, background_fill_color="lightgrey",
+                   title="Number repesentation", toolbar_location=None, 
+                   match_aspect=True, x_range=[-6,2])
+        p.grid.visible = False
+        p.axis.visible = False
+        p.hex_tile(q, r, size=1, fill_color=["firebrick"]*3 + ["navy"]*4,
+                   line_color="white", alpha=0.5)
+    
+        labels = LabelSet(x=-0.75, y=-0.75, text='label', level='glyph',
+                          source=source, text_font_size="40pt")
+    
+        p.add_layout(labels)
+        chart_item = json_item(p)
+        return chart_item
+```
 
 This code snippet shows how the source may be updated every 300 ms and how the data is processed further within the adapter which is a small snippet of JavaScript Code. On Python side the AjaxDataSource behaves mostly like every static data source which is of the format
 
