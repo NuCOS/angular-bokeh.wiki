@@ -22,7 +22,11 @@ For the back-end we stick as always to Python, because it offers all kind of con
 We are also very happy to extend our typically used web server technology with the asynchronous programming paradigm, that means we use aiohttp as our standard python web server.
 To connect both parts we decided to make extensive use of websockets, which guarantees a responsive data stream in both directions via standard tcp/ip protocol.
 
-Some typical problems which arise on the way are e.g.
-dynamic data provision within charts or number representation,
-using independent Bokeh charts in the Angular app, each chart should be a component and the content of the chart is fully back-end driven,
-flexibility - for example - to arrange charts on the board.
+## [[Reactive-event-driven-Bokeh-Charts]]
+
+Some typical problems which arise on the way and can be avoided are e.g.
+
+* individual data update event driven (each chart should be a component and the content of the chart is fully back-end driven), 
+* dynamic data provision within charts or number representation,
+* using independent Bokeh charts in the Angular app,
+* flexibility - for example - to arrange charts on the board.
