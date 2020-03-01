@@ -81,7 +81,7 @@ Since there are very view examples available on the internet we decided to give 
 
 We are now focusing on the Angular side. First of all we create a service in which we connect to the global Bokeh object 
 
-~~~python
+~~~typescript
 declare var Bokeh: any;
 interface Roots {[index: string]: any};
 ~~~
