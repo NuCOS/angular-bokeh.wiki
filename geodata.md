@@ -8,7 +8,7 @@ http://infographics.quantecdc.es:8080/dashboard
 
 From January 2020 on the Corona virus started with some reported regional cases in China. Now at the end of February the disease is evidently revealed as being a worldwide phenomena, since it is spreading out easily in our interconnected world even with increasing speed recently.
 
-The data source for the infographics app is provided by the link https://www.kaggle.com/sudalairajkumar/novel-corona-virus-2019-dataset with a permissive license  CC0: Public Domain. The data was collected by Johns Hopkins University and from WHO, CDC, NHC and DXY in the first place. Thanks for the regular update.
+The data source used for the infographics app is provided by the link https://www.kaggle.com/sudalairajkumar/novel-corona-virus-2019-dataset with a permissive license  CC0: Public Domain. The data was collected by Johns Hopkins University and from WHO, CDC, NHC and DXY in the first place. Thanks for the regular update.
 
 
 ## Presenting World Geographical Data 
@@ -33,7 +33,7 @@ The confirmed number of infections of the Corona virus we show by a half transpa
 
 The position of the circles are connected to the country to which the number belongs. The coordinates of the countries we get from Nominatim which is provided in a python module named geopy.geocoders.
 
-Since the data is inherently time dependent we made the date as a user selectable parameter. Thus the user may follow at least roughly the world wide spread by changing the date successively from the 22 of January when the data starts until today. As already said before: since the number of infections in China is overwhelming large the observation is a little bit biased. So let's take a closer look on each country.
+Since the data is inherently time dependent we made the date as a user selectable parameter. Thus the user may follow at least roughly the world wide spread by changing the date successively from the 22nd January when the data starts until today. As already said before: since the number of infections in China is overwhelmingly large the observation is a little bit biased. So let's take a closer look on each country.
 
 ## Focus the Number of Confirmed Infections of each Country
 
@@ -52,8 +52,8 @@ data = pd.read_csv("2019_nCoV_data.csv")
 data['ObservationDate'] = data['ObservationDate'].apply(pd.to_datetime)
 ~~~
 
-The second line changes the observation data column into a python datetime format which is in the end comparable object in contrast to a string date.
-Since we are not interested in the data of each city or province we accumulate the data with respect to the country column and the observation date column
+The second line changes the observation data column into a python datetime format which is the end a comparable object in contrast to a string date.
+Since we are not interested in the data of each city or province we accumulate the data with respect to the country column and the observation date column.
 
 ~~~python
 cases = pd.DataFrame(data.groupby(['Country/Region', 'ObservationDate'])["Confirmed"].sum())
@@ -69,11 +69,11 @@ To rearange the index and create then again a separate country and date column w
 
 ## Events in Angular and Python
 
-Angular has implemented and in fact is build upon an inherent event driven mechanism, that's why it is evidently very attractive to combine Python's async paradigm with Angular event detection.
+Angular is implemented and build upon an inherent event driven mechanism, that's why it is evidently very attractive to combine Python's async paradigm with Angular event detection.
 
 On Python side the most mature web server which deals with async is aiohttp. It offers also a simple possibility to open up a websocket server onto which the Angular client can connect to.
 
-Last time we have published the combination of Angular with Bokeh charts we send the chart in json format via the websocket connection to angular. But we relied upon the ajax calls for update since the BokehJS API offers mainly the black boxed embed method for embedding charts. After investigating the API a little bit deeper it seems very viable not to use the embed method but to go through the embedding step by step. Thus we have been able to extract the bokeh Document object and from the this object we got access to the data source.
+Last time we have published the combination of Angular with Bokeh charts we sent the chart in json format via the websocket connection to angular. But we relied upon the ajax calls for update since the BokehJS API offers mainly the black boxed embed method for embedding charts. After investigating the API a little bit deeper it seems very viable not to use the embed method but to go through the embedding step by step. Thus we have been able to extract the bokeh Document object and from this object we got access to the data source.
 
 Since there are very view examples available on the internet we decided to give a little bit of insight into what you can do with the source object and how we can in fact use it to change the update paradigm to event driven.
 
