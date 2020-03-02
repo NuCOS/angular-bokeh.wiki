@@ -20,7 +20,7 @@ This can be achieved using the web-app architecture we provide in this repositor
 we have built a dynamic dashboard with our recently proposed architecture. It consists of Angular as a framework which has grown into a very mature front-end solution in the last few years. It offers nice standard components of web apps within Angular Material, which can be extended easily to any more complex view or component.
 For the back-end we stick as always to Python, because it offers all kind of connectivity with very low development overhead and because it is simply a good language. Furthermore it offers a broad range of data processing tools like AI/Deep Learning Tools, Mathematical Tools and last but not least plotting tools like Bokeh, which we are going to use in this presentation.
 
-[[geodata]]
+* [[Geo-And-Time-Series-Data]]
 
 We are also very happy to extend our typically used web server technology with the asynchronous programming paradigm, that means we use aiohttp as our standard python web server.
 To connect both parts we decided to make extensive use of websockets, which guarantees a responsive data stream in both directions via standard tcp/ip protocol.
