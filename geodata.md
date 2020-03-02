@@ -125,5 +125,4 @@ public updateChartData(source: any, chartId: string) {
 
 Whenever a relevant websocket message arrives in the MessageService, the source change event is emitted, which causes an inherent chart redraw event. This subscription must be done only once for any new source and it should be made sure, that when the chart component is removed the subscription is unsubscribed. 
 
-In our next article we will give more insight in the python back-end handling of the events. We will argue that from our point of view it has some advantages to 
-use websocket connection since it gives also the possibility for displaying back-end events which would be impossible with a bare web api.
+In our next article we will give more insight in the python back-end handling of the events. We will argue that from our point of view it has some advantages to use websocket connection since it gives also the possibility for displaying back-end events which would be impossible with a bare web api.
