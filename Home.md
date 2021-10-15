@@ -33,3 +33,19 @@ Some typical problems which arise on the way and can be avoided are e.g.
 * dynamic data provision within charts or number representation,
 * using independent Bokeh charts in the Angular app,
 * flexibility - for example - to arrange charts on the board.
+
+## Hint for Issues you might run into
+
+If you are running with Angular outside of a cdn (bad internet access, etc.) then you should use npm install to add the bokeh library.
+
+Everything else in this example stays the same with the following exceptions:
+
+    Add bokeh via npm: npm i @bokeh/bokehjs --save
+    Update your angular.json file to contain the following in the scripts section:
+
+`"scripts": [`
+    `...`
+    `"node_modules/@bokeh/bokehjs/build/js/bokeh.min.js"`
+    `...`
+`]`
+
