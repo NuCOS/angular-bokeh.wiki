@@ -43,7 +43,8 @@ Everything else in this example stays the same with the following exceptions:
 - Add bokeh via npm:
 
     npm i @bokeh/bokehjs --save
-    Update your angular.json file to contain the following in the scripts section:
+
+- Update your angular.json file to contain the following in the scripts section:
 
 `"scripts": [`
     `...`
